@@ -1,0 +1,32 @@
+# Keys and sign-ins
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+token.pickle
+*.pem
+*.key
+
+# Real data: only data/sample/ is uploaded
+data/*
+!data/sample/
+
+# Results
+output/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Web projects
+node_modules/
+dist/
+
+# Computer clutter
+.DS_Store
+Thumbs.db
